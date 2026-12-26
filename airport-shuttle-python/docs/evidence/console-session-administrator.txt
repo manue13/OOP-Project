@@ -1,0 +1,538 @@
+AIRPORT SHUTTLE - accounts, fleet and scheduling
+Demo logins: admin@shuttle.test, elena@shuttle.test, dritan@shuttle.test
+Demo password: Shuttle2026
+
+=== START ===
+1. Register
+2. Log in
+0. Exit
+Choose: 2
+--- Log in (type 'cancel' to stop) ---
+Email: admin@shuttle.test
+Password: Shuttle2026
+  Welcome, Alma Admin.
+
+=== ADMINISTRATOR ===
+1. Fleet
+2. Schedule
+3. My profile
+0. Log out
+Choose: 1
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 2
+Full name: New Driver
+Email: dritan@shuttle.test
+  ! An account with the email dritan@shuttle.test already exists.
+Email: new@shuttle.test
+First password (8+ characters, letters and digits): Drive2027
+Phone: 0691112223
+Address: 1 New Road
+Licence number: LIC10001
+  ! A driver with the licence LIC10001 already exists.
+Licence number: LIC20001
+  Driver added: U006  New Driver  <new@shuttle.test>  licence LIC20001
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 3
+--- Drivers ---
+U003  Dritan Driver  <dritan@shuttle.test>  licence LIC10001
+U004  Mira Driver  <mira@shuttle.test>  licence LIC10002
+U005  Besa Driver  <besa@shuttle.test>  licence LIC10003
+U006  New Driver  <new@shuttle.test>  licence LIC20001
+Driver id: U003
+Press Enter to keep a value.
+Full name [Dritan Driver]: Dritan Hoxha
+Email [dritan@shuttle.test]: 
+Phone [+355690000003]: 
+Address [3 Station Road]: 
+Licence number [LIC10001]: LIC10009
+  Driver saved: U003  Dritan Hoxha  <dritan@shuttle.test>  licence LIC10009
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 4
+--- Drivers ---
+U003  Dritan Hoxha  <dritan@shuttle.test>  licence LIC10009
+U004  Mira Driver  <mira@shuttle.test>  licence LIC10002
+U005  Besa Driver  <besa@shuttle.test>  licence LIC10003
+U006  New Driver  <new@shuttle.test>  licence LIC20001
+Driver id: U004
+  Driver deactivated. Check Schedule > List trips for trips that need a new driver.
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 6
+Type: 1 Sedan (3), 2 Minivan (7), 3 Minibus (16): 1
+Plate: aa 101 tr
+  ! A vehicle with the plate AA101TR already exists.
+Plate: cancel
+  Cancelled. Nothing was changed.
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 6
+Type: 1 Sedan (3), 2 Minivan (7), 3 Minibus (16): 3
+Plate: BB505TR
+  Vehicle added: BB505TR  Minibus, 16 seats, private rate EUR 80.00
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 8
+--- Vehicles ---
+AA101TR  Sedan, 3 seats, private rate EUR 30.00
+AA202TR  Minivan, 7 seats, private rate EUR 45.00
+AA303TR  Minibus, 16 seats, private rate EUR 80.00
+AA404TR  Minivan, 7 seats, private rate EUR 45.00
+BB505TR  Minibus, 16 seats, private rate EUR 80.00
+Vehicle plate: AA404TR
+  Vehicle deactivated. Check Schedule > List trips for trips that need a new vehicle.
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 7
+--- Vehicles ---
+AA101TR  Sedan, 3 seats, private rate EUR 30.00
+AA202TR  Minivan, 7 seats, private rate EUR 45.00
+AA303TR  Minibus, 16 seats, private rate EUR 80.00
+AA404TR  Minivan, 7 seats, private rate EUR 45.00  [INACTIVE]
+BB505TR  Minibus, 16 seats, private rate EUR 80.00
+Vehicle plate: BB505TR
+New plate [BB505TR]: AA303TR
+  ! A vehicle with the plate AA303TR already exists.
+New plate [BB505TR]: BB506TR
+  Vehicle saved: BB506TR  Minibus, 16 seats, private rate EUR 80.00
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 1
+--- Drivers ---
+U003  Dritan Hoxha  <dritan@shuttle.test>  licence LIC10009
+U004  Mira Driver  <mira@shuttle.test>  licence LIC10002  [INACTIVE]
+U005  Besa Driver  <besa@shuttle.test>  licence LIC10003
+U006  New Driver  <new@shuttle.test>  licence LIC20001
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 5
+--- Vehicles ---
+AA101TR  Sedan, 3 seats, private rate EUR 30.00
+AA202TR  Minivan, 7 seats, private rate EUR 45.00
+AA303TR  Minibus, 16 seats, private rate EUR 80.00
+AA404TR  Minivan, 7 seats, private rate EUR 45.00  [INACTIVE]
+BB506TR  Minibus, 16 seats, private rate EUR 80.00
+
+=== FLEET ===
+1. List drivers
+2. Add driver
+3. Edit driver
+4. Deactivate or reactivate driver
+5. List vehicles
+6. Add vehicle
+7. Edit vehicle plate
+8. Deactivate or reactivate vehicle
+0. Back
+Choose: 0
+
+=== ADMINISTRATOR ===
+1. Fleet
+2. Schedule
+3. My profile
+0. Log out
+Choose: 2
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 2
+Route id, for example R3: R1
+  ! Route R1 already exists.
+Route id, for example R3: R3
+Route name: Harbour to Airport
+First stop code, for example CTR: HRB
+First stop name: Harbour
+Is it an airport? (y/n): n
+Next stop code, for example CTR: APT
+Minutes from the first stop: 30
+Seat fare from the first stop in EUR: abc
+  ! Please enter an amount such as 12.50.
+Seat fare from the first stop in EUR: 9.50
+Add another stop? (y/n): n
+  Route added: R3  Harbour to Airport: Harbour (+0 min, EUR 0.00) > Airport (+30 min, EUR 9.50)
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 2
+Route id, for example R3: R4
+Route name: City loop
+First stop code, for example CTR: CTR
+Next stop code, for example CTR: STN
+Minutes from the first stop: 20
+Seat fare from the first stop in EUR: 3
+Add another stop? (y/n): n
+  ! A route must either start or end at an airport.
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 4
+--- Routes ---
+R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 12.00)
+R2  Airport to City Centre: Airport (+0 min, EUR 0.00) > Train Station (+30 min, EUR 8.00) > City Centre (+40 min, EUR 12.00)
+R3  Harbour to Airport: Harbour (+0 min, EUR 0.00) > Airport (+30 min, EUR 9.50)
+Route id: R1
+  ! Route R1 has trips and cannot be removed.
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 4
+--- Routes ---
+R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 12.00)
+R2  Airport to City Centre: Airport (+0 min, EUR 0.00) > Train Station (+30 min, EUR 8.00) > City Centre (+40 min, EUR 12.00)
+R3  Harbour to Airport: Harbour (+0 min, EUR 0.00) > Airport (+30 min, EUR 9.50)
+Route id: R3
+  Route R3 removed.
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 3
+--- Routes ---
+R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 12.00)
+R2  Airport to City Centre: Airport (+0 min, EUR 0.00) > Train Station (+30 min, EUR 8.00) > City Centre (+40 min, EUR 12.00)
+Route id: R1
+Route name [City Centre to Airport]: 
+Change the fare to a stop? (y/n): y
+Stop code: APT
+New seat fare in EUR: 13
+  Route saved: R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 13.00)
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 6
+--- Routes ---
+R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 13.00)
+R2  Airport to City Centre: Airport (+0 min, EUR 0.00) > Train Station (+30 min, EUR 8.00) > City Centre (+40 min, EUR 12.00)
+Route id: R1
+Departure date (YYYY-MM-DD): 2020-01-01
+Departure time (HH:MM): 10:00
+  ! The departure must be in the future.
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 6
+--- Routes ---
+R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 13.00)
+R2  Airport to City Centre: Airport (+0 min, EUR 0.00) > Train Station (+30 min, EUR 8.00) > City Centre (+40 min, EUR 12.00)
+Route id: R1
+Departure date (YYYY-MM-DD): 2026-12-26
+Departure time (HH:MM): 11:40
+Free at that time:
+  1. AA101TR  Sedan, 3 seats, private rate EUR 30.00
+  2. AA303TR  Minibus, 16 seats, private rate EUR 80.00
+  3. BB506TR  Minibus, 16 seats, private rate EUR 80.00
+Vehicle number: 1
+Free at that time:
+  1. U003  Dritan Hoxha  <dritan@shuttle.test>  licence LIC10009
+  2. U005  Besa Driver  <besa@shuttle.test>  licence LIC10003
+  3. U006  New Driver  <new@shuttle.test>  licence LIC20001
+Driver number: 1
+  Published: T0016  ShuttleTrip  R1  2026-12-26 11:40 > 12:20  AA101TR   Dritan Hoxha  0/3  ASSIGNED
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 7
+--- Routes ---
+R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 13.00)
+R2  Airport to City Centre: Airport (+0 min, EUR 0.00) > Train Station (+30 min, EUR 8.00) > City Centre (+40 min, EUR 12.00)
+Route id: R1
+Departure date (YYYY-MM-DD): 2026-12-26
+Departure time (HH:MM): 13:00
+Free at that time:
+  1. AA101TR  Sedan, 3 seats, private rate EUR 30.00
+  2. AA202TR  Minivan, 7 seats, private rate EUR 45.00
+  3. BB506TR  Minibus, 16 seats, private rate EUR 80.00
+Vehicle number: 1
+  Created: T0017  PrivateTrip  R1  2026-12-26 13:00 > 13:40  AA101TR   no driver  0/3  SCHEDULED  << needs a driver
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 8
+--- Trips ---
+T0001  ShuttleTrip  R1  2026-12-26 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0004  ShuttleTrip  R2  2026-12-26 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0002  ShuttleTrip  R1  2026-12-26 11:30 > 12:10  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0016  ShuttleTrip  R1  2026-12-26 11:40 > 12:20  AA101TR   Dritan Hoxha  0/3  ASSIGNED
+T0003  ShuttleTrip  R1  2026-12-26 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0017  PrivateTrip  R1  2026-12-26 13:00 > 13:40  AA101TR   no driver  0/3  SCHEDULED  << needs a driver
+T0005  ShuttleTrip  R2  2026-12-26 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0006  ShuttleTrip  R1  2026-12-27 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0009  ShuttleTrip  R2  2026-12-27 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0007  ShuttleTrip  R1  2026-12-27 11:30 > 12:10  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0008  ShuttleTrip  R1  2026-12-27 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0010  ShuttleTrip  R2  2026-12-27 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0011  ShuttleTrip  R1  2026-12-28 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0014  ShuttleTrip  R2  2026-12-28 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0012  ShuttleTrip  R1  2026-12-28 11:30 > 12:10  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0013  ShuttleTrip  R1  2026-12-28 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0015  ShuttleTrip  R2  2026-12-28 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+Trip id: T0017
+Free at that time:
+  1. U005  Besa Driver  <besa@shuttle.test>  licence LIC10003
+  2. U006  New Driver  <new@shuttle.test>  licence LIC20001
+Driver number: 2
+  Saved: T0017  PrivateTrip  R1  2026-12-26 13:00 > 13:40  AA101TR   New Driver  0/3  ASSIGNED
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 8
+--- Trips ---
+T0001  ShuttleTrip  R1  2026-12-26 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0004  ShuttleTrip  R2  2026-12-26 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0002  ShuttleTrip  R1  2026-12-26 11:30 > 12:10  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0016  ShuttleTrip  R1  2026-12-26 11:40 > 12:20  AA101TR   Dritan Hoxha  0/3  ASSIGNED
+T0003  ShuttleTrip  R1  2026-12-26 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0017  PrivateTrip  R1  2026-12-26 13:00 > 13:40  AA101TR   New Driver  0/3  ASSIGNED
+T0005  ShuttleTrip  R2  2026-12-26 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0006  ShuttleTrip  R1  2026-12-27 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0009  ShuttleTrip  R2  2026-12-27 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0007  ShuttleTrip  R1  2026-12-27 11:30 > 12:10  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0008  ShuttleTrip  R1  2026-12-27 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0010  ShuttleTrip  R2  2026-12-27 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0011  ShuttleTrip  R1  2026-12-28 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0014  ShuttleTrip  R2  2026-12-28 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0012  ShuttleTrip  R1  2026-12-28 11:30 > 12:10  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0013  ShuttleTrip  R1  2026-12-28 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0015  ShuttleTrip  R2  2026-12-28 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+Trip id: T0002
+Free at that time:
+  1. U005  Besa Driver  <besa@shuttle.test>  licence LIC10003
+  2. U006  New Driver  <new@shuttle.test>  licence LIC20001
+Driver number: 1
+  Saved: T0002  ShuttleTrip  R1  2026-12-26 11:30 > 12:10  AA202TR   Besa Driver  0/7  ASSIGNED
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 9
+--- Trips ---
+T0001  ShuttleTrip  R1  2026-12-26 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0004  ShuttleTrip  R2  2026-12-26 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0002  ShuttleTrip  R1  2026-12-26 11:30 > 12:10  AA202TR   Besa Driver  0/7  ASSIGNED
+T0016  ShuttleTrip  R1  2026-12-26 11:40 > 12:20  AA101TR   Dritan Hoxha  0/3  ASSIGNED
+T0003  ShuttleTrip  R1  2026-12-26 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0017  PrivateTrip  R1  2026-12-26 13:00 > 13:40  AA101TR   New Driver  0/3  ASSIGNED
+T0005  ShuttleTrip  R2  2026-12-26 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0006  ShuttleTrip  R1  2026-12-27 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0009  ShuttleTrip  R2  2026-12-27 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0007  ShuttleTrip  R1  2026-12-27 11:30 > 12:10  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0008  ShuttleTrip  R1  2026-12-27 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0010  ShuttleTrip  R2  2026-12-27 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0011  ShuttleTrip  R1  2026-12-28 07:00 > 07:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0014  ShuttleTrip  R2  2026-12-28 09:00 > 09:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0012  ShuttleTrip  R1  2026-12-28 11:30 > 12:10  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+T0013  ShuttleTrip  R1  2026-12-28 13:00 > 13:40  AA303TR   Dritan Hoxha  0/16  ASSIGNED
+T0015  ShuttleTrip  R2  2026-12-28 16:00 > 16:40  AA202TR   Mira Driver  0/7  ASSIGNED  << driver deactivated
+Trip id: T0002
+Free at that time:
+  1. AA303TR  Minibus, 16 seats, private rate EUR 80.00
+  2. BB506TR  Minibus, 16 seats, private rate EUR 80.00
+Vehicle number: 1
+  Saved: T0002  ShuttleTrip  R1  2026-12-26 11:30 > 12:10  AA303TR   Besa Driver  0/16  ASSIGNED
+
+=== SCHEDULE ===
+1. List routes
+2. Add route
+3. Edit route name or fare
+4. Remove unused route
+5. List trips
+6. Publish shuttle departure
+7. Create private transfer
+8. Assign or change driver
+9. Change vehicle
+0. Back
+Choose: 0
+
+=== ADMINISTRATOR ===
+1. Fleet
+2. Schedule
+3. My profile
+0. Log out
+Choose: 0
+
+=== START ===
+1. Register
+2. Log in
+0. Exit
+Choose: 0
+Goodbye.
+[exit code 0]

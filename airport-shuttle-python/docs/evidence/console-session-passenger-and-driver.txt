@@ -1,0 +1,164 @@
+AIRPORT SHUTTLE - accounts, fleet and scheduling
+Demo logins: admin@shuttle.test, elena@shuttle.test, dritan@shuttle.test
+Demo password: Shuttle2026
+
+=== START ===
+1. Register
+2. Log in
+0. Exit
+Choose: abc
+  ! Please enter a number from 0 to 2.
+Choose: 9
+  ! Please enter a number from 0 to 2.
+Choose: 1
+--- Create a passenger account (type 'cancel' to stop) ---
+Full name:   
+  ! Name must not be empty.
+Full name: Ana Test
+Email: ana@test
+  ! Email must look like name@example.com.
+Email: elena@shuttle.test
+  ! An account with the email elena@shuttle.test already exists.
+Email: ana@example.com
+Password (8+ characters, letters and digits): short
+  ! Password must have 8 to 128 characters, with at least one letter and one digit.
+Password (8+ characters, letters and digits): Travel2027
+Phone: 12
+  ! Phone must have 7 to 15 digits, with an optional + in front.
+Phone: +355 69 123 4567
+Address: 5 Lake Street
+  Account U006 created. You can now log in.
+
+=== START ===
+1. Register
+2. Log in
+0. Exit
+Choose: 2
+--- Log in (type 'cancel' to stop) ---
+Email: ana@example.com
+Password: wrongpass1
+  ! Email or password is incorrect.
+
+=== START ===
+1. Register
+2. Log in
+0. Exit
+Choose: 2
+--- Log in (type 'cancel' to stop) ---
+Email: ana@example.com
+Password: Travel2027
+  Welcome, Ana Test.
+
+=== PASSENGER ===
+1. Search departures
+2. My profile
+0. Log out
+Choose: 1
+--- Search departures ---
+R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 12.00)
+R2  Airport to City Centre: Airport (+0 min, EUR 0.00) > Train Station (+30 min, EUR 8.00) > City Centre (+40 min, EUR 12.00)
+Route id: R9
+  ! No route has the id R9.
+Route id: R1
+Travel date (YYYY-MM-DD): 2027-02-30
+  ! Please enter a real date such as 2027-01-15.
+Travel date (YYYY-MM-DD): 2026-12-26
+Take-off time (HH:MM, or Enter to see all): 25:00
+  ! Please enter a 24-hour time such as 14:30.
+Take-off time (HH:MM, or Enter to see all): 14:30
+Take-off date [2026-12-26]: 
+T0001  2026-12-26 07:00 > 07:40  16 seats left  EUR 12.00 per seat
+T0002  2026-12-26 11:30 > 12:10  7 seats left  EUR 12.00 per seat
+
+=== PASSENGER ===
+1. Search departures
+2. My profile
+0. Log out
+Choose: 1
+--- Search departures ---
+R1  City Centre to Airport: City Centre (+0 min, EUR 0.00) > Train Station (+10 min, EUR 4.00) > Airport (+40 min, EUR 12.00)
+R2  Airport to City Centre: Airport (+0 min, EUR 0.00) > Train Station (+30 min, EUR 8.00) > City Centre (+40 min, EUR 12.00)
+Route id: R2
+Travel date (YYYY-MM-DD): 2026-12-26
+Landing time (HH:MM, or Enter to see all): 14:30
+Landing date [2026-12-26]: 
+T0005  2026-12-26 16:00 > 16:40  7 seats left  EUR 12.00 per seat
+
+=== PASSENGER ===
+1. Search departures
+2. My profile
+0. Log out
+Choose: 2
+--- My profile ---
+Id:      U006 (PASSENGER)
+Name:    Ana Test
+Email:   ana@example.com
+Phone:   +355691234567
+Address: 5 Lake Street
+Press Enter to keep a value, or type 'cancel' to leave the profile unchanged.
+Full name [Ana Test]: 
+Email [ana@example.com]: bad-email
+  ! Email must look like name@example.com.
+Email [ana@example.com]: elena@shuttle.test
+  ! An account with the email elena@shuttle.test already exists.
+Email [ana@example.com]: cancel
+  Cancelled. Nothing was changed.
+
+=== PASSENGER ===
+1. Search departures
+2. My profile
+0. Log out
+Choose: 2
+--- My profile ---
+Id:      U006 (PASSENGER)
+Name:    Ana Test
+Email:   ana@example.com
+Phone:   +355691234567
+Address: 5 Lake Street
+Press Enter to keep a value, or type 'cancel' to leave the profile unchanged.
+Full name [Ana Test]: 
+Email [ana@example.com]: ana.new@example.com
+Phone [+355691234567]: 
+Address [5 Lake Street]: 
+  Profile saved.
+--- My profile ---
+Id:      U006 (PASSENGER)
+Name:    Ana Test
+Email:   ana.new@example.com
+Phone:   +355691234567
+Address: 5 Lake Street
+
+=== PASSENGER ===
+1. Search departures
+2. My profile
+0. Log out
+Choose: 0
+
+=== START ===
+1. Register
+2. Log in
+0. Exit
+Choose: 2
+--- Log in (type 'cancel' to stop) ---
+Email: dritan@shuttle.test
+Password: Shuttle2026
+  Welcome, Dritan Driver.
+
+=== DRIVER ===
+1. My trips
+0. Log out
+Choose: 1
+  Trip and passenger lists are added by Student 2 (FR11).
+
+=== DRIVER ===
+1. My trips
+0. Log out
+Choose: 0
+
+=== START ===
+1. Register
+2. Log in
+0. Exit
+Choose: 0
+Goodbye.
+[exit code 0]
