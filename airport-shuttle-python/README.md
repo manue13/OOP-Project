@@ -1,6 +1,6 @@
 # Airport Shuttle & Scheduled Pre-Booking Management System (Python)
 
-Student 1's part: **accounts, fleet and scheduling**. Python 3.11 or later, standard library only, console menus, data in memory.
+Accounts, fleet, scheduling, booking, payment, trip operations and reports. Python 3.11 or later, standard library only, console menus, data in memory.
 
 ## Run
 
@@ -8,7 +8,7 @@ Student 1's part: **accounts, fleet and scheduling**. Python 3.11 or later, stan
 python -m airport_shuttle
 ```
 
-Run the 15 tests:
+Run the 33 tests:
 
 ```
 python -m unittest -v
@@ -31,23 +31,14 @@ Passwords are not shown while you type them.
 airport_shuttle/
   accounts/          users, vehicles, login, fleet, validation, demo data, shared menu classes
   scheduling/        locations, routes, trips, search, clash checks, menus
-  student1_demo.py   launcher for this part alone (removed at integration)
+  booking/           bookings, fares, luggage, payments, refunds, passenger menu
+  app/               start, role menus, driver menu, trip cancellation, notifications, reports
   __main__.py        start of the program
-tests/               T1.1 - T1.8 and T3.1 - T3.7
+tests/               30 unit tests and 3 end-to-end tests
 docs/
-  Project_Report_Student_1.docx
-  Requirements_Audit.md
-  To_Complete.md
-  diagrams/          5 draw.io files with PNG copies
-  evidence/          test output and two console sessions
+  Project_Report.docx   the report of the complete project
+  diagrams/             10 draw.io files with PNG copies
+  evidence/             test output and console sessions of the accounts and scheduling part
 ```
 
-## Integration for Student 2
-
-1. Create one `AccountService`, `Fleet` and `ScheduleManager`, as `student1_demo.py` does.
-2. Give `BookingManager` the schedule as a `TripScheduler`.
-3. For a booking, call `reserve_seats(trip_id, seats)`. If payment fails, call `release_seats(trip_id, seats)`.
-   For a private transfer, also call `cancel_trip(trip_id)`, or the vehicle stays blocked.
-4. For a cancelled trip, call `cancel_trip(trip_id)` first, then cancel the bookings and notify the passengers.
-5. Extend `ShuttleException` for the booking exceptions. `ConsoleMenu` then shows their messages.
-6. Start the new `Main` from `__main__.py` and delete `student1_demo.py`.
+For a simulated card payment, any 16 digits work. Numbers that end in 0000 are refused.
